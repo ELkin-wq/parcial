@@ -1,0 +1,4 @@
+C:\Users\USUARIO\Downloads\Parcial\Parcial\src\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Downloads\Parcial\Parcial\src\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Downloads\Parcial\Parcial\src\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\USUARIO\Downloads\Parcial\Parcial\src\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
